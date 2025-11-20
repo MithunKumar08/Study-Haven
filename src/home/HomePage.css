@@ -1,37 +1,56 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: black; /* Set the background color to black */
-    margin: 0;
-    padding: 0;
-    color: white; /* Set the default text color to white */
+  font-family: "Poppins", sans-serif;
+  background: #0a0a0a; /* Deep dark but smooth */
+  color: #eaeaea; /* Brighter text */
+  line-height: 1.7;
 }
 
-.home {
-    color: white; /* Set the text color to white */
-    line-height: 1.6;
-}
-
+/* ===== Hero Section ===== */
 .hero {
-    position: relative;
-    background: url('http://localhost:3000/assets/images/Home1.png') no-repeat center center; /* Background image */
-    background-size: cover; /* Cover the entire hero section */
-    padding: 50px 20px;
-    height: 350px;
-    text-align: center;
-    color: white; /* Set the text color to white */
+  position: relative;
+  background: url('http://localhost:3000/assets/images/Home1.png') center/cover no-repeat;
+  height: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+
+/* Dark overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); /* Darker for better visibility */
+  backdrop-filter: blur(3px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
 }
 
 .hero-content h1 {
-    font-size: 2.5em;
-    margin-bottom: 10px;
-    color: rgb(15, 14, 14); /* Set the text color to white */
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
 }
 
 .hero-content p {
-    font-size: 1.2em;
-    margin-bottom: 20px;
-    color: rgb(2, 2, 2); /* Set the text color to white */
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #f2f2f2;
 }
+
+/* ===== Section Wrapper ===== */
 
 .features, .events, .how-it-works {
     padding: 20px;

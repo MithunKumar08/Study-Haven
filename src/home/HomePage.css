@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black; /* Set the background color to black */
+    margin: 0;
+    padding: 0;
+    color: white; /* Set the default text color to white */
+}
+
+.home {
+    color: white; /* Set the text color to white */
+    line-height: 1.6;
+}
+
+.hero {
+    position: relative;
+    background: url('http://localhost:3000/assets/images/Home1.png') no-repeat center center; /* Background image */
+    background-size: cover; /* Cover the entire hero section */
+    padding: 50px 20px;
+    height: 350px;
+    text-align: center;
+    color: white; /* Set the text color to white */
+}
+
+.hero-content h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: rgb(15, 14, 14); /* Set the text color to white */
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: rgb(2, 2, 2); /* Set the text color to white */
+}
+
+.features, .events, .how-it-works {
+    padding: 20px;
+    margin: 20px 0;
+    background: #333; /* Dark grey background for sections */
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    color: white; /* Set the text color to white */
+}
+
+.features h2, .events h2, .how-it-works h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: white; /* Set the text color to white */
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.features ul li {
+    font-size: 1.1em;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    color: white; /* Set the text color to white */
+}
+
+.features ul li::before {
+    content: '✔️';
+    margin-right: 10px;
+    color: white; /* Set the icon color to white */
+}
+
+.events ul {
+    list-style: none;
+    padding: 0;
+}
+
+.events ul li {
+    font-size: 1.1em;
+    margin: 10px 0;
+    color: white; /* Set the text color to white */
+}
+
+.how-it-works p {
+    font-size: 1.1em;
+    margin: 10px 0;
+    color: white; /* Set the text color to white */
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2em;
+    }
+
+    .hero-content p {
+        font-size: 1em;
+    }
+
+    .features h2, .new-section h2, .how-it-works h2 {
+        font-size: 1.5em;
+    }
+}

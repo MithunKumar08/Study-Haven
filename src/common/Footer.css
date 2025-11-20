@@ -1,0 +1,14 @@
+/* Footer Section */
+.my-footer {
+    background-color: #262626; /* Darker Graphite Black */
+    padding: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    color: #f4f4f4; /* Light Gray */
+    margin: 0;
+    font-size: 0.9rem;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
